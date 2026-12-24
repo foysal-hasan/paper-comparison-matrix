@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Paper comparison matrix</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="/static/style.css">
+<link rel="stylesheet" href="matrix.css">
+<script type="module" src="app.js"></script>
+</head>
+<body>
+<header>
+  <a class="home" href="/" aria-label="All products">◂</a><strong>Paper comparison matrix</strong>
+  <nav id="nav" aria-label="Main" hidden><a href="#">All matrices</a></nav>
+  <div class="who" id="who"></div>
+</header>
+<p id="message" role="status" aria-live="polite"></p>
+<main id="home" class="page" hidden>
+  <h1>Compare papers in one table</h1>
+  <p>Add papers, and each gets a row: how the study was done, who took part, what it found. Every cell keeps the passage that supports it.</p>
+  <form id="make" class="row"><label class="hide" for="name">Name of the matrix</label><input id="name" name="name" maxlength="200" required placeholder="Naps and memory"><button class="main">New matrix</button><button id="example" type="button">Add an invented example</button></form>
+  <ul id="matrices" class="products"></ul>
+  <button id="older" type="button" class="link" hidden>Show older</button>
+</main>
+<main id="matrix" class="board" hidden>
+  <section id="table" aria-label="Matrix"></section>
+  <section id="cell" tabindex="-1" aria-label="Evidence" hidden></section>
+</main>
+</body>
+</html>
