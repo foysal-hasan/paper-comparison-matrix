@@ -1,0 +1,11 @@
+SYNTHETIC PAPER - FICTIONAL STUDY, AUTHORS AND DATA
+Title: Desk naps and word recall in an invented firm
+Authors: A. Placeholder, B. Example (University of Nowhere)
+
+Methods. This was a randomised controlled trial. We allocated 84 office workers to a 20-minute nap or
+to quiet rest. Word recall was tested once, four hours later.
+
+Results. Word recall was 12% higher in the nap group than in the rest group (95% CI 3% to 21%).
+Self-rated alertness did not differ between groups.
+
+Limitations. We could not blind participants, and all of them came from a single firm.
